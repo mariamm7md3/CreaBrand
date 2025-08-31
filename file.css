@@ -1,0 +1,28 @@
+.header-title{
+    font-size: 48px;
+    font-weight: bold;
+}
+body::before{
+  display: block;
+  content: '';
+  height: 60px;
+}
+html {
+  scroll-padding-top: 50px; 
+}
+ 
+#service .card {
+  border-radius: 15px;
+  transition: all 0.3s ease-in-out;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+#service .card:hover {
+  transform: scale(1.05);
+  background-color: #051308 !important;
+  color: #a8ffb4 !important;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+
+
